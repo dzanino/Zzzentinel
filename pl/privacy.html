@@ -63,63 +63,63 @@
 
   <div class="card tldr" lang="pl">
     <h2>Polityka prywatności</h2>
-    <p><strong>W skrócie: nagrania i analizy powstają i zostają na twoim iPhonie, a twórca aplikacji nic nie otrzymuje.</strong> Zzzentinel nie ma serwera, kont użytkowników, reklam, analityki ani śledzenia w aplikacji. Coś opuszcza telefon tylko wtedy, gdy sam to udostępnisz lub zgodzisz się wysłać jeden klip do Apple w celu transkrypcji (wyjaśnienie poniżej).</p>
+    <p><strong>W skrócie: nagrania i analizy powstają i zostają na twoim iPhonie, a twórca aplikacji nic nie otrzymuje.</strong> Zzzentinel nie ma serwera, kont użytkowników, reklam, analityki ani śledzenia w aplikacji. Coś opuszcza telefon tylko wtedy, gdy sam to udostępnisz lub zgodzisz się wysłać jeden klip do Apple w celu transkrypcji (wyjaśnienie poniżej).</p>
 
     <h3>Kto odpowiada</h3>
     <p>Zzzentinel tworzy MUDr. Ján Šikuta, lekarz. Kontakt: <a href="mailto:admin@breathune.eu">admin@breathune.eu</a>.</p>
 
     <h3>Co przetwarza aplikacja</h3>
     <ul>
-      <li><strong>Nagrania dźwiękowe i analizy</strong>: powstają tylko podczas nocy, którą sam rozpoczniesz przyciskiem <em>Rozpocznij noc</em>, i zostają w pamięci aplikacji na twoim iPhonie.</li>
-      <li><strong>Rozpoznawanie dźwięków i trening własnego modelu</strong> (Core&nbsp;ML / Create&nbsp;ML) odbywają się w całości na iPhonie. Twój <code>my_night.mlmodel</code> zostaje tam, dopóki go nie wyeksportujesz.</li>
-      <li><strong>Częstość oddechu</strong>: w nocy aplikacja szacuje ją na iPhonie na podstawie głośności w mikrofonie. To szacowanie jest zawsze włączone i zachowuje tylko liczby i czasy.</li>
-      <li><strong>Ciche odcinki oddechu</strong>: wykrywanie jest domyślnie wyłączone. Jeśli je włączysz, iPhone wylicza je z rytmu dźwięków oddechu i przy danej nocy zachowuje krótki klip każdego odcinka.</li>
+      <li><strong>Nagrania dźwiękowe i analizy</strong>: powstają tylko podczas nocy, którą sam rozpoczniesz przyciskiem <em>Rozpocznij noc</em>, i zostają w pamięci aplikacji na twoim iPhonie.</li>
+      <li><strong>Rozpoznawanie dźwięków i trening własnego modelu</strong> (Core&nbsp;ML / Create&nbsp;ML) odbywają się w całości na iPhonie. Twój <code>my_night.mlmodel</code> zostaje tam, dopóki go nie wyeksportujesz.</li>
+      <li><strong>Częstość oddechu</strong>: w nocy aplikacja szacuje ją na iPhonie na podstawie głośności w mikrofonie. To szacowanie jest zawsze włączone i zachowuje tylko liczby i czasy.</li>
+      <li><strong>Ciche odcinki oddechu</strong>: wykrywanie jest domyślnie wyłączone. Jeśli je włączysz, iPhone wylicza je z rytmu dźwięków oddechu i przy danej nocy zachowuje krótki klip każdego odcinka.</li>
       <li><strong>Czujniki ruchu</strong> (CoreMotion) są odczytywane tylko wtedy, gdy strażnik jest włączony, aby wykryć ruch telefonu; odczyty nigdy nie są zapisywane.</li>
-      <li><strong>Mikrofon w trybie strażnika</strong>: strażnik potrzebuje go przez cały czas, gdy jest włączony. Mierzony jest tylko chwilowy poziom dźwięku. <strong>Nic nie jest nagrywane</strong>, zapisywane ani wysyłane. Opcja w Ustawieniach sprawia, że alarm włączają tylko bardzo głośne dźwięki.</li>
-      <li><strong>PIN strażnika</strong> jest przechowywany tylko jako skrót (SHA-256 z solą) w pęku kluczy, tylko na tym urządzeniu, i nie ma go w kopiach zapasowych. Jest niezależny od kodu odblokowania telefonu.</li>
+      <li><strong>Mikrofon w trybie strażnika</strong>: strażnik potrzebuje go przez cały czas, gdy jest włączony. Mierzony jest tylko chwilowy poziom dźwięku. <strong>Nic nie jest nagrywane</strong>, zapisywane ani wysyłane. Opcja w Ustawieniach sprawia, że alarm włączają tylko bardzo głośne dźwięki.</li>
+      <li><strong>PIN strażnika</strong> jest przechowywany tylko jako skrót (SHA-256 z solą) w pęku kluczy, tylko na tym urządzeniu, i nie ma go w kopiach zapasowych. Jest niezależny od kodu odblokowania telefonu.</li>
     </ul>
 
     <h3>Transkrypcja mowy</h3>
-    <p>Transkrypcja mówienia przez sen działa tylko wtedy, gdy o nią poprosisz, i działa na iPhonie. Jeśli twój język nie jest obsługiwany na urządzeniu, aplikacja najpierw pyta o ten jeden klip. Tylko gdy się zgodzisz, rozpoznawanie mowy Apple przetwarza ten klip na serwerach Apple, zgodnie z warunkami Apple. Nic innego nie opuszcza w ten sposób telefonu.</p>
+    <p>Transkrypcja mówienia przez sen działa tylko wtedy, gdy o nią poprosisz, i działa na iPhonie. Jeśli twój język nie jest obsługiwany na urządzeniu, aplikacja najpierw pyta o ten jeden klip. Tylko gdy się zgodzisz, rozpoznawanie mowy Apple przetwarza ten klip na serwerach Apple, zgodnie z warunkami Apple. Nic innego nie opuszcza w ten sposób telefonu.</p>
 
     <h3>Apple Zdrowie</h3>
-    <p>Odczyt z Apple Zdrowie jest opcjonalny i domyślnie wyłączony. Jeśli w Ustawieniach włączysz „Sen i oddech ze Zdrowia”, Zzzentinel odczyta fazy snu i częstość oddechu dla nocy, które monitorował. Tylko je odczytuje: są zapisywane przy tej nocy na twoim iPhonie, do Zdrowia nigdy nic nie jest zapisywane i nie są przekazywane do Breathune. Odczyt możesz w każdej chwili wyłączyć w ustawieniach aplikacji lub Zdrowia.</p>
+    <p>Odczyt z Apple Zdrowie jest opcjonalny i domyślnie wyłączony. Jeśli w Ustawieniach włączysz „Sen i oddech ze Zdrowia”, Zzzentinel odczyta fazy snu i częstość oddechu dla nocy, które monitorował. Tylko je odczytuje: są zapisywane przy tej nocy na twoim iPhonie, do Zdrowia nigdy nic nie jest zapisywane i nie są przekazywane do Breathune. Odczyt możesz w każdej chwili wyłączyć w ustawieniach aplikacji lub Zdrowia.</p>
 
-    <h3>Apple Watch, Siri i Skróty</h3>
-    <p>Jeśli korzystasz z aplikacji na Apple&nbsp;Watch, między zegarkiem a iPhone’em wymieniane są tylko: stan strażnika, PIN, który wpisujesz na zegarku przy wyłączaniu, polecenia z zegarka oraz dane o nocy, które zegarek pokazuje: czy noc trwa, jej początek i godzina budzenia, a dla ostatniej nocy początek, koniec, minuty chrapania i to, czy zapis jest pełny. Żaden dźwięk nie jest wysyłany na zegarek. Przesyłanie odbywa się szyfrowanym lokalnym łączem Apple (WatchConnectivity) między twoimi urządzeniami, nigdy przez nasz serwer, a PIN nie jest zapisywany na zegarku. Polecenia Siri i Skrótów aplikacja wykonuje na urządzeniu.</p>
+    <h3>Apple Watch, Siri i Skróty</h3>
+    <p>Jeśli korzystasz z aplikacji na Apple&nbsp;Watch, między zegarkiem a iPhone’em wymieniane są tylko: stan strażnika, PIN, który wpisujesz na zegarku przy wyłączaniu, polecenia z zegarka oraz dane o nocy, które zegarek pokazuje: czy noc trwa, jej początek i godzina budzenia, a dla ostatniej nocy początek, koniec, minuty chrapania i to, czy zapis jest pełny. Żaden dźwięk nie jest wysyłany na zegarek. Przesyłanie odbywa się szyfrowanym lokalnym łączem Apple (WatchConnectivity) między twoimi urządzeniami, nigdy przez nasz serwer, a PIN nie jest zapisywany na zegarku. Polecenia Siri i Skrótów aplikacja wykonuje na urządzeniu.</p>
 
-    <h3>Połączenie z aplikacją Breathune</h3>
-    <p>Dotyczy to tylko sytuacji, gdy Breathune (tego samego autora) jest zainstalowana na tym samym iPhonie; jeśli nie jest, nic nie jest udostępniane. Połączenie korzysta ze wspólnego folderu na urządzeniu (App Group). Zzzentinel zostawia tam krótkie podsumowanie zakończonych nocy: początek i koniec, czasy i poziomy chrapania, liczby kategorii dźwięków, szacunek częstości oddechu z mikrofonu oraz to, przez jaką część nocy oddech był słyszalny. Żadnego dźwięku i żadnej mowy. W drugą stronę Zzzentinel odczytuje z Breathune wieczorne ćwiczenia oddechowe, wynik nocy i tętno. Obie aplikacje sygnalizują też, kiedy monitorują noc, aby nie konkurować o mikrofon. Nic z tego nie opuszcza telefonu przez to połączenie.</p>
+    <h3>Połączenie z aplikacją Breathune</h3>
+    <p>Dotyczy to tylko sytuacji, gdy Breathune (tego samego autora) jest zainstalowana na tym samym iPhonie; jeśli nie jest, nic nie jest udostępniane. Połączenie korzysta ze wspólnego folderu na urządzeniu (App Group). Zzzentinel zostawia tam krótkie podsumowanie zakończonych nocy: początek i koniec, czasy i poziomy chrapania, liczby kategorii dźwięków, szacunek częstości oddechu z mikrofonu oraz to, przez jaką część nocy oddech był słyszalny. Żadnego dźwięku i żadnej mowy. W drugą stronę Zzzentinel odczytuje z Breathune wieczorne ćwiczenia oddechowe, wynik nocy i tętno. Obie aplikacje sygnalizują też, kiedy monitorują noc, aby nie konkurować o mikrofon. Nic z tego nie opuszcza telefonu przez to połączenie.</p>
 
-    <h3>Co zostaje na iPhonie i jak długo</h3>
-    <p>Noce, próbki treningowe i wytrenowane modele zostają na iPhonie, dopóki ich nie usuniesz. Dla nocy jest też opcjonalny limit <em>Przechowuj noce</em> (7, 30 lub 90 dni albo na zawsze, co jest ustawieniem domyślnym). Aplikacja prosi o potwierdzenie przed usunięciem, a usuniętej nocy nie da się przywrócić.</p>
+    <h3>Co zostaje na iPhonie i jak długo</h3>
+    <p>Noce, próbki treningowe i wytrenowane modele zostają na iPhonie, dopóki ich nie usuniesz. Dla nocy jest też opcjonalny limit <em>Przechowuj noce</em> (7, 30 lub 90 dni albo na zawsze, co jest ustawieniem domyślnym). Aplikacja prosi o potwierdzenie przed usunięciem, a usuniętej nocy nie da się przywrócić.</p>
 
     <h3>Kopie zapasowe</h3>
-    <p>Nocne nagrania, próbki treningowe, wytrenowane modele i podsumowania udostępniane Breathune są wyłączone z kopii zapasowych iCloud i na komputerze. Zwykłe ustawienia mogą znaleźć się w kopii zapasowej urządzenia. Po przejściu na nowego iPhone’a noce więc nie przechodzą. Aby je zachować, użyj eksportu ZIP w Ustawieniach lub w menu Eksport danej nocy. Aplikacja nie potrafi importować nocy z pliku ZIP.</p>
+    <p>Nocne nagrania, próbki treningowe, wytrenowane modele i podsumowania udostępniane Breathune są wyłączone z kopii zapasowych iCloud i na komputerze. Zwykłe ustawienia mogą znaleźć się w kopii zapasowej urządzenia. Po przejściu na nowego iPhone’a noce więc nie przechodzą. Aby je zachować, użyj eksportu ZIP w Ustawieniach lub w menu Eksport danej nocy. Aplikacja nie potrafi importować nocy z pliku ZIP.</p>
 
     <h3>Aplikacja Pliki</h3>
-    <p>Nagrania można też otworzyć w aplikacji Pliki, każdy, kto potrafi odblokować twojego iPhone’a. <strong>PIN strażnika ich nie chroni.</strong></p>
+    <p>Nagrania można też otworzyć w aplikacji Pliki, każdy, kto potrafi odblokować twojego iPhone’a. <strong>PIN strażnika ich nie chroni.</strong></p>
 
-    <h3>Udostępnianie i eksport</h3>
-    <p>Poza opisaną wyżej transkrypcją dane opuszczają iPhone’a tylko wtedy, gdy sam je wyeksportujesz przez systemowe udostępnianie, na przykład zapis jako zwykły tekst, pojedyncze lub scalone nagranie, ZIP jednej nocy lub wszystkich nocy (nagrania, zapis i tabela <code>events.csv</code> z twoimi potwierdzeniami), „Podsumowanie dla lekarza” (PDF z nagraniami wokół najdłuższych cichych odcinków) lub wytrenowany model. O miejscu docelowym decydujesz wtedy ty.</p>
+    <h3>Udostępnianie i eksport</h3>
+    <p>Poza opisaną wyżej transkrypcją dane opuszczają iPhone’a tylko wtedy, gdy sam je wyeksportujesz przez systemowe udostępnianie, na przykład zapis jako zwykły tekst, pojedyncze lub scalone nagranie, ZIP jednej nocy lub wszystkich nocy (nagrania, zapis i tabela <code>events.csv</code> z twoimi potwierdzeniami), „Podsumowanie dla lekarza” (PDF z nagraniami wokół najdłuższych cichych odcinków) lub wytrenowany model. O miejscu docelowym decydujesz wtedy ty.</p>
 
     <h3>Odinstalowanie</h3>
-    <p>Odinstalowanie Zzzentinel usuwa jego dane z iPhone’a, z wyjątkiem wspólnego folderu z podsumowaniami, który zostaje na telefonie, dopóki nie usuniesz także Breathune. Nie dotyczy to plików, które wcześniej wyeksportowałeś.</p>
+    <p>Odinstalowanie Zzzentinel usuwa jego dane z iPhone’a, z wyjątkiem wspólnego folderu z podsumowaniami, który zostaje na telefonie, dopóki nie usuniesz także Breathune. Nie dotyczy to plików, które wcześniej wyeksportowałeś.</p>
 
     <h3>Twoje prawa</h3>
-    <p>Twórca aplikacji nie ma żadnych nagrań, więc dostęp i usuwanie odbywają się na twoim telefonie: wyeksportuj, co chcesz, usuń noce lub odinstaluj aplikację. Jeśli napiszesz do pomocy technicznej, widzę twój adres e-mail i wiadomość, i przechowuję je tylko tak długo, jak to potrzebne do odpowiedzi. Możesz o nie zapytać lub poprosić o ich usunięcie pod adresem <a href="mailto:admin@breathune.eu">admin@breathune.eu</a>. Możesz też złożyć skargę do organu ochrony danych.</p>
+    <p>Twórca aplikacji nie ma żadnych nagrań, więc dostęp i usuwanie odbywają się na twoim telefonie: wyeksportuj, co chcesz, usuń noce lub odinstaluj aplikację. Jeśli napiszesz do pomocy technicznej, widzę twój adres e-mail i wiadomość, i przechowuję je tylko tak długo, jak to potrzebne do odpowiedzi. Możesz o nie zapytać lub poprosić o ich usunięcie pod adresem <a href="mailto:admin@breathune.eu">admin@breathune.eu</a>. Możesz też złożyć skargę do organu ochrony danych.</p>
 
     <h3>Ta strona</h3>
-    <p>Strona ma anonimowy licznik odwiedzin GoatCounter (goatcounter.com). Działa tylko na stronie, w aplikacji nie ma nic takiego. Nie używa plików cookie ani identyfikatorów. Przy otwarciu strony przeglądarka wysyła usłudze adres strony, stronę, z której przyszedłeś, rozmiar ekranu i typ przeglądarki. Usługa używa adresu IP tylko do ustalenia kraju i go nie przechowuje. Aby nie liczyć tego samego odwiedzającego dwa razy, przechowuje najwyżej przez 8 godzin jednokierunkowy odcisk żądania, z którego nie da się ustalić, kim jesteś. Sama strona jest hostowana na GitHub Pages, które również widzą zwykłe żądania internetowe. Przeglądarka zapamiętuje na twoim urządzeniu tylko wybrany język.</p>
+    <p>Strona ma anonimowy licznik odwiedzin GoatCounter (goatcounter.com). Działa tylko na stronie, w aplikacji nie ma nic takiego. Nie używa plików cookie ani identyfikatorów. Przy otwarciu strony przeglądarka wysyła usłudze adres strony, stronę, z której przyszedłeś, rozmiar ekranu i typ przeglądarki. Usługa używa adresu IP tylko do ustalenia kraju i go nie przechowuje. Aby nie liczyć tego samego odwiedzającego dwa razy, przechowuje najwyżej przez 8 godzin jednokierunkowy odcisk żądania, z którego nie da się ustalić, kim jesteś. Sama strona jest hostowana na GitHub Pages, które również widzą zwykłe żądania internetowe. Przeglądarka zapamiętuje na twoim urządzeniu tylko wybrany język.</p>
 
-    <h3>Inne osoby w pokoju i dzieci</h3>
-    <p>Jeśli w pokoju śpi ktoś jeszcze, najpierw mu o tym powiedz. Zzzentinel może nagrać także jego głos i nie rozróżnia, kto chrapie. Nocne nagrania mogą uchwycić wrażliwe treści, więc rozważnie obchodź się z eksportami i szanuj prywatność innych. Twórca aplikacji nie otrzymuje z niej żadnych danych, a więc także danych dzieci.</p>
+    <h3>Inne osoby w pokoju i dzieci</h3>
+    <p>Jeśli w pokoju śpi ktoś jeszcze, najpierw mu o tym powiedz. Zzzentinel może nagrać także jego głos i nie rozróżnia, kto chrapie. Nocne nagrania mogą uchwycić wrażliwe treści, więc rozważnie obchodź się z eksportami i szanuj prywatność innych. Twórca aplikacji nie otrzymuje z niej żadnych danych, a więc także danych dzieci.</p>
 
     <h3>Informacje zdrowotne</h3>
-    <p>Zzzentinel <strong>nie jest wyrobem medycznym</strong>. Wykrywanie cichych odcinków oddechu jest eksperymentalne: aplikacja słyszy tylko dźwięk, cichy odcinek może być po prostu cichym oddechem, którego telefon nie wychwycił, a żaden wynik niczego nie wyklucza. To nie jest diagnoza ani badanie przesiewowe w kierunku bezdechu i nie zastępuje badania lekarskiego.</p>
+    <p>Zzzentinel <strong>nie jest wyrobem medycznym</strong>. Wykrywanie cichych odcinków oddechu jest eksperymentalne: aplikacja słyszy tylko dźwięk, cichy odcinek może być po prostu cichym oddechem, którego telefon nie wychwycił, a żaden wynik niczego nie wyklucza. To nie jest diagnoza ani badanie przesiewowe w kierunku bezdechu i nie zastępuje badania lekarskiego.</p>
 
     <h3>Zmiany tej polityki</h3>
-    <p>Wszelkie zmiany opublikujemy na tej stronie wraz z nową datą obowiązywania.</p>
+    <p>Wszelkie zmiany opublikujemy na tej stronie wraz z nową datą obowiązywania.</p>
   </div>
 
 </div>

@@ -62,63 +62,63 @@
 
   <div class="card tldr sk" lang="sk">
     <h2>Zásady ochrany súkromia</h2>
-    <p><strong>Krátka verzia: nahrávky a analýzy vznikajú a zostávajú v tvojom iPhone a vývojár nedostáva nič.</strong> Zzzentinel nemá server, používateľské účty, reklamy, analytiku ani sledovanie v appke. Z telefónu niečo odíde, len keď to sám zdieľaš alebo súhlasíš s poslaním jedného klipu Apple na prepis (vysvetlenie nižšie).</p>
+    <p><strong>Krátka verzia: nahrávky a analýzy vznikajú a zostávajú v tvojom iPhone a vývojár nedostáva nič.</strong> Zzzentinel nemá server, používateľské účty, reklamy, analytiku ani sledovanie v appke. Z telefónu niečo odíde, len keď to sám zdieľaš alebo súhlasíš s poslaním jedného klipu Apple na prepis (vysvetlenie nižšie).</p>
 
     <h3>Kto je zodpovedný</h3>
     <p>Zzzentinel vytvoril MUDr. Ján Šikuta, lekár. Kontakt: <a href="mailto:admin@breathune.eu">admin@breathune.eu</a>.</p>
 
     <h3>Čo aplikácia spracúva</h3>
     <ul>
-      <li><strong>Zvukové nahrávky a analýzy</strong>: vznikajú len počas noci, ktorú sám spustíš tlačidlom <em>Začať noc</em>, a ostávajú v úložisku appky v tvojom iPhone.</li>
-      <li><strong>Rozpoznávanie zvukov a tréning vlastného modelu</strong> (Core&nbsp;ML / Create&nbsp;ML) prebiehajú celé v iPhone. Tvoj model <code>my_night.mlmodel</code> tam ostáva, kým ho sám neexportuješ.</li>
-      <li><strong>Dychová frekvencia</strong>: počas noci ju appka odhaduje v iPhone z hlasitosti mikrofónu. Tento odhad je vždy zapnutý a ukladá len čísla a časy.</li>
-      <li><strong>Tiché úseky v dýchaní</strong>: hľadanie je predvolene vypnuté. Ak ho zapneš, iPhone ich vypočíta z časovania dychových zvukov a ku každému uloží pri danej noci krátky klip.</li>
+      <li><strong>Zvukové nahrávky a analýzy</strong>: vznikajú len počas noci, ktorú sám spustíš tlačidlom <em>Začať noc</em>, a ostávajú v úložisku appky v tvojom iPhone.</li>
+      <li><strong>Rozpoznávanie zvukov a tréning vlastného modelu</strong> (Core&nbsp;ML / Create&nbsp;ML) prebiehajú celé v iPhone. Tvoj model <code>my_night.mlmodel</code> tam ostáva, kým ho sám neexportuješ.</li>
+      <li><strong>Dychová frekvencia</strong>: počas noci ju appka odhaduje v iPhone z hlasitosti mikrofónu. Tento odhad je vždy zapnutý a ukladá len čísla a časy.</li>
+      <li><strong>Tiché úseky v dýchaní</strong>: hľadanie je predvolene vypnuté. Ak ho zapneš, iPhone ich vypočíta z časovania dychových zvukov a ku každému uloží pri danej noci krátky klip.</li>
       <li><strong>Pohybové senzory</strong> (CoreMotion) sa čítajú len počas aktívneho strážcu, aby zachytili pohyb telefónu; namerané hodnoty sa nikde neukladajú.</li>
-      <li><strong>Mikrofón v režime strážcu</strong>: strážca ho potrebuje po celý čas, keď je aktívny. Meria sa len okamžitá hladina zvuku. <strong>Nič sa nenahráva</strong>, neukladá ani neodosiela. Možnosť v Nastaveniach zariadi, že alarm spustia len veľmi hlasné zvuky.</li>
-      <li><strong>PIN strážcu</strong> sa ukladá len ako odtlačok (SHA-256 so soľou) v Keychaine, len v tomto zariadení, a nie je v zálohách. Je nezávislý od kódu na odomknutie telefónu.</li>
+      <li><strong>Mikrofón v režime strážcu</strong>: strážca ho potrebuje po celý čas, keď je aktívny. Meria sa len okamžitá hladina zvuku. <strong>Nič sa nenahráva</strong>, neukladá ani neodosiela. Možnosť v Nastaveniach zariadi, že alarm spustia len veľmi hlasné zvuky.</li>
+      <li><strong>PIN strážcu</strong> sa ukladá len ako odtlačok (SHA-256 so soľou) v Keychaine, len v tomto zariadení, a nie je v zálohách. Je nezávislý od kódu na odomknutie telefónu.</li>
     </ul>
 
     <h3>Prepis reči</h3>
-    <p>Prepis rozprávania zo sna beží len vtedy, keď oň požiadaš, a beží v iPhone. Ak tvoj jazyk nemá podporu priamo v zariadení, appka sa najprv opýta na ten jeden klip. Len ak súhlasíš, spracuje tento klip rozpoznávanie reči od Apple na serveroch Apple podľa podmienok Apple. Nič iné z telefónu takto neodíde.</p>
+    <p>Prepis rozprávania zo sna beží len vtedy, keď oň požiadaš, a beží v iPhone. Ak tvoj jazyk nemá podporu priamo v zariadení, appka sa najprv opýta na ten jeden klip. Len ak súhlasíš, spracuje tento klip rozpoznávanie reči od Apple na serveroch Apple podľa podmienok Apple. Nič iné z telefónu takto neodíde.</p>
 
     <h3>Apple Zdravie</h3>
-    <p>Čítanie z Apple Zdravia je voliteľné a predvolene vypnuté. Ak v Nastaveniach zapneš „Spánok a dych zo Zdravia“, Zzzentinel pre noci, ktoré sledoval, prečíta fázy spánku a dychovú frekvenciu. Údaje len číta: ukladá ich pri danej noci v iPhone, do Zdravia nikdy nič nezapisuje a Breathune ich neodovzdáva. Čítanie môžeš kedykoľvek vypnúť v Nastaveniach appky alebo v nastaveniach Zdravia.</p>
+    <p>Čítanie z Apple Zdravia je voliteľné a predvolene vypnuté. Ak v Nastaveniach zapneš „Spánok a dych zo Zdravia“, Zzzentinel pre noci, ktoré sledoval, prečíta fázy spánku a dychovú frekvenciu. Údaje len číta: ukladá ich pri danej noci v iPhone, do Zdravia nikdy nič nezapisuje a Breathune ich neodovzdáva. Čítanie môžeš kedykoľvek vypnúť v Nastaveniach appky alebo v nastaveniach Zdravia.</p>
 
-    <h3>Apple Watch, Siri a Skratky</h3>
-    <p>Ak používaš appku pre Apple&nbsp;Watch, medzi hodinkami a iPhonom sa vymieňa len stav strážcu, PIN, ktorý na hodinkách zadáš pri vypínaní, povely z hodiniek a údaje o noci, ktoré hodinky ukazujú: či noc beží, jej začiatok a čas budenia, a pri poslednej noci začiatok, koniec, minúty chrápania a či je záznam úplný. Žiadny zvuk sa na hodinky neposiela. Prenos zabezpečuje šifrované lokálne spojenie Apple (WatchConnectivity) medzi tvojimi vlastnými zariadeniami, nikdy nejde cez náš server a PIN sa na hodinkách neukladá. Povely zo Siri a Skratiek appka vykonáva v zariadení.</p>
+    <h3>Apple Watch, Siri a Skratky</h3>
+    <p>Ak používaš appku pre Apple&nbsp;Watch, medzi hodinkami a iPhonom sa vymieňa len stav strážcu, PIN, ktorý na hodinkách zadáš pri vypínaní, povely z hodiniek a údaje o noci, ktoré hodinky ukazujú: či noc beží, jej začiatok a čas budenia, a pri poslednej noci začiatok, koniec, minúty chrápania a či je záznam úplný. Žiadny zvuk sa na hodinky neposiela. Prenos zabezpečuje šifrované lokálne spojenie Apple (WatchConnectivity) medzi tvojimi vlastnými zariadeniami, nikdy nejde cez náš server a PIN sa na hodinkách neukladá. Povely zo Siri a Skratiek appka vykonáva v zariadení.</p>
 
-    <h3>Prepojenie s aplikáciou Breathune</h3>
-    <p>Platí to len vtedy, keď je v tom istom iPhone nainštalovaná aj Breathune (od toho istého autora); ak nie je, nič sa nezdieľa. Prepojenie používa spoločný priečinok v zariadení (App Group). Zzzentinel tam ukladá krátky súhrn dokončených nocí: začiatok a koniec, časy a úrovne chrápania, počty kategórií zvukov, odhad dychovej frekvencie z mikrofónu a to, akú časť noci bolo dych počuť. Žiadny zvuk a žiadna reč. Opačným smerom Zzzentinel číta z Breathune večerné dychové cvičenia, skóre noci a tep. Obe appky si oznamujú aj to, že práve sledujú noc, aby si nebrali mikrofón. Nič z toho cez toto prepojenie neopúšťa telefón.</p>
+    <h3>Prepojenie s aplikáciou Breathune</h3>
+    <p>Platí to len vtedy, keď je v tom istom iPhone nainštalovaná aj Breathune (od toho istého autora); ak nie je, nič sa nezdieľa. Prepojenie používa spoločný priečinok v zariadení (App Group). Zzzentinel tam ukladá krátky súhrn dokončených nocí: začiatok a koniec, časy a úrovne chrápania, počty kategórií zvukov, odhad dychovej frekvencie z mikrofónu a to, akú časť noci bolo dych počuť. Žiadny zvuk a žiadna reč. Opačným smerom Zzzentinel číta z Breathune večerné dychové cvičenia, skóre noci a tep. Obe appky si oznamujú aj to, že práve sledujú noc, aby si nebrali mikrofón. Nič z toho cez toto prepojenie neopúšťa telefón.</p>
 
-    <h3>Čo ostáva v iPhone a ako dlho</h3>
-    <p>Noci, tréningové vzorky a natrénované modely ostávajú v iPhone, kým ich nevymažeš. Pre noci je tu aj voliteľný limit <em>Uchovávať noci</em> (7, 30 alebo 90 dní, alebo navždy, čo je predvolené). Appka sa pred mazaním opýta a vymazanú noc už nemožno obnoviť.</p>
+    <h3>Čo ostáva v iPhone a ako dlho</h3>
+    <p>Noci, tréningové vzorky a natrénované modely ostávajú v iPhone, kým ich nevymažeš. Pre noci je tu aj voliteľný limit <em>Uchovávať noci</em> (7, 30 alebo 90 dní, alebo navždy, čo je predvolené). Appka sa pred mazaním opýta a vymazanú noc už nemožno obnoviť.</p>
 
     <h3>Zálohy</h3>
-    <p>Nočné nahrávky, tréningové vzorky, natrénované modely a súhrny zdieľané s Breathune nie sú v zálohách do iCloudu ani do počítača. Bežné nastavenia v zálohe zariadenia byť môžu. Po prechode na nový iPhone sa teda noci neprenesú. Ak si ich chceš nechať, exportuj ich do ZIP v Nastaveniach alebo v menu Export pri danej noci. Appka noci zo ZIP importovať nevie.</p>
+    <p>Nočné nahrávky, tréningové vzorky, natrénované modely a súhrny zdieľané s Breathune nie sú v zálohách do iCloudu ani do počítača. Bežné nastavenia v zálohe zariadenia byť môžu. Po prechode na nový iPhone sa teda noci neprenesú. Ak si ich chceš nechať, exportuj ich do ZIP v Nastaveniach alebo v menu Export pri danej noci. Appka noci zo ZIP importovať nevie.</p>
 
     <h3>Aplikácia Súbory</h3>
-    <p>Nahrávky sa dajú otvoriť aj v aplikácii Súbory, a to každým, kto vie odomknúť tvoj iPhone. <strong>PIN strážcu ich nechráni.</strong></p>
+    <p>Nahrávky sa dajú otvoriť aj v aplikácii Súbory, a to každým, kto vie odomknúť tvoj iPhone. <strong>PIN strážcu ich nechráni.</strong></p>
 
-    <h3>Zdieľanie a export</h3>
-    <p>Okrem vyššie opísaného prepisu údaje opúšťajú iPhone, len keď ich sám exportuješ cez systémové zdieľanie: napríklad prepis ako obyčajný text, jednotlivú či zlepenú nahrávku, ZIP jednej noci alebo všetkých nocí (nahrávky, prepis a tabuľka <code>events.csv</code> vrátane tvojich potvrdení), „Súhrn pre lekára“ (PDF s nahrávkami okolia najdlhších tichých úsekov) alebo natrénovaný model. O cieli vtedy rozhoduješ ty.</p>
+    <h3>Zdieľanie a export</h3>
+    <p>Okrem vyššie opísaného prepisu údaje opúšťajú iPhone, len keď ich sám exportuješ cez systémové zdieľanie: napríklad prepis ako obyčajný text, jednotlivú či zlepenú nahrávku, ZIP jednej noci alebo všetkých nocí (nahrávky, prepis a tabuľka <code>events.csv</code> vrátane tvojich potvrdení), „Súhrn pre lekára“ (PDF s nahrávkami okolia najdlhších tichých úsekov) alebo natrénovaný model. O cieli vtedy rozhoduješ ty.</p>
 
     <h3>Odinštalovanie</h3>
-    <p>Odinštalovaním Zzzentinelu sa jeho dáta z iPhonu odstránia, len spoločný priečinok so súhrnmi ostane v telefóne, kým neodstrániš aj Breathune. Súborov, ktoré si predtým exportoval, sa to netýka.</p>
+    <p>Odinštalovaním Zzzentinelu sa jeho dáta z iPhonu odstránia, len spoločný priečinok so súhrnmi ostane v telefóne, kým neodstrániš aj Breathune. Súborov, ktoré si predtým exportoval, sa to netýka.</p>
 
     <h3>Tvoje práva</h3>
-    <p>Vývojár nemá žiadne nahrávky, takže prístup k údajom a ich vymazanie prebiehajú v tvojom telefóne: exportuj, čo chceš, vymaž noci alebo odinštaluj appku. Ak napíšeš na podporu, vidím tvoju e-mailovú adresu a správu a uchovávam ich len tak dlho, ako treba na odpoveď. Môžeš sa na ne opýtať alebo požiadať o ich vymazanie na <a href="mailto:admin@breathune.eu">admin@breathune.eu</a>. Sťažnosť môžeš podať aj úradu na ochranu osobných údajov.</p>
+    <p>Vývojár nemá žiadne nahrávky, takže prístup k údajom a ich vymazanie prebiehajú v tvojom telefóne: exportuj, čo chceš, vymaž noci alebo odinštaluj appku. Ak napíšeš na podporu, vidím tvoju e-mailovú adresu a správu a uchovávam ich len tak dlho, ako treba na odpoveď. Môžeš sa na ne opýtať alebo požiadať o ich vymazanie na <a href="mailto:admin@breathune.eu">admin@breathune.eu</a>. Sťažnosť môžeš podať aj úradu na ochranu osobných údajov.</p>
 
     <h3>Tento web</h3>
-    <p>Web má anonymné počítadlo návštev GoatCounter (goatcounter.com). Je len na webe, v appke nič také nie je. Nepoužíva cookies ani identifikátory. Pri otvorení stránky prehliadač pošle službe adresu stránky, web, z ktorého si prišiel, veľkosť obrazovky a typ prehliadača. Služba z IP adresy určí len krajinu a IP adresu neukladá. Aby toho istého návštevníka nerátala dvakrát, pamätá si najviac 8 hodín jednosmerný odtlačok požiadavky, z ktorého sa nedá zistiť, kto si. Samotný web beží na GitHub Pages, ktoré tiež vidia bežné webové požiadavky. Prehliadač si v tvojom zariadení pamätá len výber jazyka.</p>
+    <p>Web má anonymné počítadlo návštev GoatCounter (goatcounter.com). Je len na webe, v appke nič také nie je. Nepoužíva cookies ani identifikátory. Pri otvorení stránky prehliadač pošle službe adresu stránky, web, z ktorého si prišiel, veľkosť obrazovky a typ prehliadača. Služba z IP adresy určí len krajinu a IP adresu neukladá. Aby toho istého návštevníka nerátala dvakrát, pamätá si najviac 8 hodín jednosmerný odtlačok požiadavky, z ktorého sa nedá zistiť, kto si. Samotný web beží na GitHub Pages, ktoré tiež vidia bežné webové požiadavky. Prehliadač si v tvojom zariadení pamätá len výber jazyka.</p>
 
-    <h3>Ďalšie osoby v izbe a deti</h3>
-    <p>Ak s tebou v izbe spí niekto ďalší, najprv mu to povedz. Zzzentinel môže nahrať aj jeho hlas a nerozozná, kto chrápe. Nočné nahrávky môžu zachytiť citlivý obsah, s exportmi preto nakladaj uvážlivo a rešpektuj súkromie ostatných. Vývojár z appky nedostáva žiadne údaje, teda ani údaje detí.</p>
+    <h3>Ďalšie osoby v izbe a deti</h3>
+    <p>Ak s tebou v izbe spí niekto ďalší, najprv mu to povedz. Zzzentinel môže nahrať aj jeho hlas a nerozozná, kto chrápe. Nočné nahrávky môžu zachytiť citlivý obsah, s exportmi preto nakladaj uvážlivo a rešpektuj súkromie ostatných. Vývojár z appky nedostáva žiadne údaje, teda ani údaje detí.</p>
 
     <h3>Zdravotné informácie</h3>
-    <p>Zzzentinel <strong>nie je zdravotnícka pomôcka</strong>. Hľadanie tichých úsekov v dýchaní je experimentálne: appka počuje len zvuk, tichý úsek môže byť len tiché dýchanie, ktoré telefón nezachytil, a žiadny výsledok nič nevylučuje. Nie je to diagnóza ani skríning apnoe a nenahrádza to lekárske vyšetrenie.</p>
+    <p>Zzzentinel <strong>nie je zdravotnícka pomôcka</strong>. Hľadanie tichých úsekov v dýchaní je experimentálne: appka počuje len zvuk, tichý úsek môže byť len tiché dýchanie, ktoré telefón nezachytil, a žiadny výsledok nič nevylučuje. Nie je to diagnóza ani skríning apnoe a nenahrádza to lekárske vyšetrenie.</p>
 
     <h3>Zmeny týchto zásad</h3>
-    <p>Prípadné zmeny zverejníme na tejto stránke spolu s novým dátumom platnosti.</p>
+    <p>Prípadné zmeny zverejníme na tejto stránke spolu s novým dátumom platnosti.</p>
   </div>
 
 
